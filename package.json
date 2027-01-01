@@ -14,9 +14,9 @@
     "test": "bun test",
     "fmt": "bun fmt --no-script",
     "fmt:check": "bun fmt --no-script --check",
-    "lint": "oxlint src tests",
-    "lint:fix": "oxlint --fix src tests",
-    "typecheck": "bunx tsc --noEmit",
+    "lint:check": "bun lint src tests",
+    "lint:fix": "bun lint --fix src tests",
+    "typecheck": "bun check",
     "website": "bun run --cwd website dev",
     "release": "git tag -a \"v$(node -p \"require('./package.json').version\")\" -m \"Release v$(node -p \"require('./package.json').version\")\" && git push --tags"
   },
@@ -30,12 +30,11 @@
   "devDependencies": {
     "@types/bun": "^1.5.0",
     "@types/node": "^25.9.13",
-    "oxlint": "^1.100.0",
-    "oxlint-tsgolint": "^7.1.2000",
     "pino-pretty": "^13.2.0"
   },
   "overrides": {
     "undici": "^6.29.1",
     "ws": "^8.21.1"
-  }
+  },
+  "packageManager": "bun@1.5.0"
 }
