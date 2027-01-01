@@ -2,6 +2,7 @@
   "name": "group-ride",
   "version": "1.13.0",
   "description": "Discord bot to organise group cycling rides",
+  "license": "MIT",
   "workspaces": [
     "website"
   ],
