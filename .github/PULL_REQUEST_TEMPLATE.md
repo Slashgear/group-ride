@@ -12,7 +12,7 @@
 ## Checklist
 
 - [ ] `bun run fmt:check` passes
-- [ ] `bun run lint` passes
+- [ ] `bun run lint:check` passes
 - [ ] `bun run test` passes
 - [ ] Tested manually on Discord or Telegram (if applicable)
 

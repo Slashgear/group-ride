@@ -4,7 +4,7 @@ Thanks for your interest in contributing to Group Ride!
 
 ## Prerequisites
 
-- [Bun](https://bun.sh) >= 1.4
+- [Bun](https://bun.sh) >= 1.5
 - [Git](https://git-scm.com)
 - A code editor with TypeScript support (VS Code, WebStorm, etc.)
 
@@ -87,16 +87,16 @@ All tests run without any external dependency.
 
 ## Code style
 
-This project uses Bun's built-in formatter (`bun fmt`, configured in `bunfig.toml`) for formatting and [oxlint](https://oxc.rs/docs/guide/usage/linter.html) for linting.
+This project uses Bun's built-in tools: `bun fmt` for formatting (configured in `bunfig.toml`) and [`bun lint`](https://bun.com/docs/lint) for linting (configured in `.oxlintrc.json`).
 
 ```bash
 bun run fmt          # format all files
 bun run fmt:check    # check without modifying (used in CI)
-bun run lint         # lint src/
+bun run lint:check   # lint src/
 bun run lint:fix     # lint + auto-fix
 ```
 
-Please run `bun run fmt` and `bun run lint` before opening a pull request. CI will enforce both.
+Please run `bun run fmt` and `bun run lint:check` before opening a pull request. CI will enforce both.
 
 ## Adding a new importer
 
@@ -114,7 +114,7 @@ Importers live in `src/services/importer/`. To add support for a new platform:
 
 1. Branch off `main` — use a descriptive name (`feat/strava-importer`, `fix/scheduler-close`)
 2. Keep PRs focused — one concern per PR
-3. Make sure `bun test`, `bun run fmt:check` and `bun run lint` all pass
+3. Make sure `bun test`, `bun run fmt:check` and `bun run lint:check` all pass
 4. Write a clear PR description explaining _why_, not just _what_
 
 ## Open questions
